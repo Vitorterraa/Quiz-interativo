@@ -1,40 +1,35 @@
+import { useState, useEffect } from "react"
+import { question } from "../../data/questions"
 import styles from "./Header.module.css"
-import { useState, useEffect } from "react";
 
 
+export default function Header({ index }) {
+  const [time, setTime] = useState(0)
 
-export default function Header() {
-const [seconds, setSeconds] = useState(0);
 
   useEffect(() => {
-
     const interval = setInterval(() => {
-      setSeconds((prev) => prev + 1);
-    }, 1000);
+      setTime(prev => prev + 1)
+    }, 1000)
 
 
-    return () => clearInterval(interval);
-  }, []);   
+    return () => clearInterval(interval)
+  }, [])
+
+
+  const minutes = Math.floor(time / 60)
+  const seconds = time % 60
+
 
   return (
-
-    <>
-    
-    
     <header className={styles.header}>
-      <h1>Quiz interativo</h1>
 
-      <span></span>
+      <h1>Quiz Interativo</h1>
 
+      <h2>Questão {question[index].id} de {question.length}</h2>
 
-      <div style={{ textAlign: "center", marginTop: "50px" }}>
-        <h1>Tempo:  {seconds}</h1>
-    </div>
+      <h3>Tempo: {minutes}:{seconds.toString().padStart(2, "0")}</h3>
+
     </header>
-
-
-    
-    </>
-  );
+  )
 }
-
