@@ -1,42 +1,76 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+.container {
+  font-family: Arial, sans-serif;
   text-align: center;
+  padding: 10px;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+
+.finish {
+  padding: 20px;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+.finish h2 {
+  color: #4b0082;
+  font-size: 24px;
+  margin-bottom: 10px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+
+.finish p {
+  font-size: 16px;
+  margin-bottom: 15px;
 }
+
+
+.cardsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
 
 .card {
-  padding: 2em;
+  background: #e0d4f7;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: left;
 }
 
-.read-the-docs {
-  color: #888;
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+
+.correct {
+  color: green;
+  font-weight: bold;
+}
+
+
+.wrong {
+  color: red;
+  font-weight: bold;
+}
+
+
+p {
+  margin: 3px 0;
+  font-size: 14px;
+}
+
+
+.restartButton {
+  margin-bottom: 15px;
+  padding: 10px 20px;
+  background: #a06ee0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
 }

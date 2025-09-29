@@ -1,0 +1,92 @@
+.scoreCard {
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #fcfcfc;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.finalTitle {
+    color: #333;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #e9ecef;
+    padding: 15px 5px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.summaryItem h4 {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: normal;
+}
+
+.scoreValue, .hitsValue, .timeValue {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 5px;
+    color: #007bff;
+}
+
+.detailsTitle {
+    margin: 40px 0 20px 0;
+    color: #333;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.questionResult {
+    text-align: left;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border-left: 5px solid;
+}
+
+
+.correct {
+    background-color: #e6f7ee;
+    border-left-color: #28a745; 
+}
+
+.incorrect {
+    background-color: #fde8e8;
+    border-left-color: #dc3545;
+}
+
+.questionResult h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.detailLine {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+.restartButton {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-bottom: 20px;
+}
+
+.restartButton:hover {
+    background-color: #0056b3;
+}
